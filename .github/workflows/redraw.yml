@@ -1,0 +1,51 @@
+name: Redraw the profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - draw.py
+      - fonts/**
+      - img/shots/**
+      - profile/README.md
+      - .github/workflows/redraw.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the font tools
+        run: pip install fonttools brotli
+
+      - name: Draw
+        run: python draw.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the cards
+        run: |
+          if git diff --quiet; then
+            echo "nothing changed, the cards on the profile are up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(profile): redraw the cards"
+          git push
