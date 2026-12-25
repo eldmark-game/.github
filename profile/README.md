@@ -13,11 +13,11 @@
 [![Eldmark: three realms fight over the forts of a central war zone](https://github.com/eldmark-game/.github/raw/main/img/eldmark.svg)](https://github.com/eldmark-game/Eldmark)
 
 <!-- devlog:start -->
-[![Weapon mastery, picked abilities, passives and the first talent tree](https://github.com/eldmark-game/.github/raw/main/img/devlog-1.svg)](https://eldmark-game.github.io/blog/2026-12-20-mastery-loadout-passives/)
+[![The 8 % budget, the data validator and the CSV export](https://github.com/eldmark-game/.github/raw/main/img/devlog-1.svg)](https://eldmark-game.github.io/blog/2026-12-25-budget-validator-and-csv/)
 
-[![Attribute points you can finally spend](https://github.com/eldmark-game/.github/raw/main/img/devlog-2.svg)](https://eldmark-game.github.io/blog/2026-12-07-attribute-points/)
+[![The bow's talent tree and the abilities inside the talent window](https://github.com/eldmark-game/.github/raw/main/img/devlog-2.svg)](https://eldmark-game.github.io/blog/2026-12-21-bow-tree-and-abilities/)
 
-[![Seven lanes, one merge](https://github.com/eldmark-game/.github/raw/main/img/devlog-3.svg)](https://eldmark-game.github.io/blog/2026-12-06-seven-lanes/)
+[![Weapon mastery, picked abilities, passives and the first talent tree](https://github.com/eldmark-game/.github/raw/main/img/devlog-3.svg)](https://eldmark-game.github.io/blog/2026-12-20-mastery-loadout-passives/)
 <!-- devlog:end -->
 
 ## Use it as a base
